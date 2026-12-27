@@ -62,3 +62,4 @@ Set up the global hotkey and turn on clipboard history on day one, before anythi
 Raycast is a product of Raycast Technologies Ltd. Raycast Pro Mac is an independent landing page and is not affiliated with or endorsed by the vendor. All product names and trademarks belong to their respective owners.
 
 <!-- m:4dffd9112e -->
+
